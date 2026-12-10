@@ -52,14 +52,6 @@ Praticar conceitos fundamentais de Python, incluindo:
 - Estruturas condicionais
 - Formatação de strings
 
-## 🚀 Próximas melhorias
-
-- [ ] Limite de tentativas de login
-- [ ] Bloqueio após tentativas incorretas
-- [ ] Cadastro de novos usuários
-- [ ] Diferentes níveis de acesso
-- [ ] Armazenamento de usuários em arquivos
-
 ---
 
 **Status:** Em desenvolvimento 🚧
